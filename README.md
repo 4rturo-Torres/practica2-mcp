@@ -70,6 +70,7 @@ Se agregaron tres solicitudes al cliente antes de cerrar la conexión. El archiv
 **1. Intento de lectura prohibida (`C:/Windows/win.ini`):**
 ```json
 {"direccion":"SERVIDOR -> CLIENTE","mensaje":{"result":{"content":[{"type":"text","text":"Access denied - path outside allowed directories: C:\\Windows\\win.ini not in C:\\Users\\Admin\\Documents\\Universidad\\Ago - Dic 2026\\Desarrollo de Agentes Inteligentes\\Unidad 3\\practica2-mcp"}],"isError":true},"jsonrpc":"2.0","id":5}}
+```
 
 **2. Método que no existe (herramientas/inventada):
 {"direccion":"SERVIDOR -> CLIENTE","mensaje":{"jsonrpc":"2.0","id":6,"error":{"code":-32601,"message":"Method not found"}}}
