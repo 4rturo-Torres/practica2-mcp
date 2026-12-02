@@ -69,5 +69,24 @@ await solicitar('tools/call', {
   arguments: { path: 'datos' },
 });
 
+// --- ACTIVIDAD C ---
+
+// 1. Lectura correcta
+await solicitar('tools/call', {
+  name: 'read_text_file',
+  arguments: { path: 'datos/calificaciones.csv' },
+});
+
+// 2. Lectura prohibida (pon la ruta de tu Windows)
+await solicitar('tools/call', {
+  name: 'read_text_file',
+  arguments: { path: 'C:/Windows/win.ini' },
+});
+
+// 3. Método inventado
+await solicitar('herramientas/inventada', {});
+
+// -------------------
+
 // 5. Al cerrar la entrada del servidor, este termina.
 servidor.stdin.end();
