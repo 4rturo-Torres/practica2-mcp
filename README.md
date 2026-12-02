@@ -92,10 +92,11 @@ Al cambiar el protocolVersion a '1999-01-01', el servidor respondió con la vers
 
 ## 7. Actividad E: Diagrama de Secuencia
 
+```mermaid
 sequenceDiagram
     participant C as Cliente
     participant S as Servidor
-    
+
     Note over C,S: Fase 1: Inicialización
     C->>S: initialize (id 1)
     S-->>C: result (versión, capacidades, serverInfo) (id 1)
@@ -118,6 +119,7 @@ sequenceDiagram
     Note over C,S: Fase 3: Cierre
     C-)S: (Cierra el stdin del proceso)
     Note over S: El servidor termina su ejecución
+```
 
 ## 8. Problemas encontrados
 
